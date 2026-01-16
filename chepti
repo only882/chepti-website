@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chepti Landing Page</title>
+<style>
+/* Reset */
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body, html {
+  width:100%;
+  height:100%;
+  font-family: Arial, sans-serif;
+  overflow:hidden;
+}
+
+/* Background slideshow */
+.slideshow {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top:0;
+  left:0;
+}
+
+.slideshow img {
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  animation: fade 15s infinite;
+}
+
+/* Timing for multiple images */
+.slideshow img:nth-child(1){ animation-delay:0s; }
+.slideshow img:nth-child(2){ animation-delay:5s; }
+.slideshow img:nth-child(3){ animation-delay:10s; }
+
+/* Fade animation */
+@keyframes fade {
+  0% { opacity:0; }
+  5% { opacity:1; }
+  33% { opacity:1; }
+  38% { opacity:0; }
+  100% { opacity:0; }
+}
+
+/* Center content */
+.content {
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  text-align:center;
+  color:white;
+  text-shadow:2px 2px 15px black;
+  z-index:1;
+  width:90%;
+}
+
+/* Main title */
+.content h1{
+  font-size:70px;
+  margin-bottom:20px;
+  animation: fadeText 15s infinite;
+}
+
+/* Subtitle / About */
+.content p{
+  font-size:25px;
+  line-height:1.5;
+  margin-bottom:30px;
+  animation: fadeText 15s infinite;
+}
+
+/* Contact info */
+.contact{
+  position:absolute;
+  bottom:30px;
+  width:100%;
+  text-align:center;
+  font-size:20px;
+  color:white;
+  text-shadow:2px 2px 10px black;
+  animation: fadeText 15s infinite;
+}
+
+/* Text fade animation synced with images */
+@keyframes fadeText{
+  0% {opacity:0;}
+  5% {opacity:1;}
+  33% {opacity:1;}
+  38% {opacity:0;}
+  100% {opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background images (replace with your 2K images) -->
+<div class="slideshow">
+  <img src="icon.jpg" alt="Chepti Image 1">
+  <img src="ico.jpg" alt="Chepti Image 2">
+  <img src="ic.jpg" alt="Chepti Image 3">
+  <img src="i.jpg" alt="Chepti Image 4">
+</div>
+
+<!-- Center content -->
+<div class="content">
+  <h1>Welcome to Chepti</h1>
+  <p>Chepti is a place of culture, tradition, and beauty.<br>
+     Explore the essence of Chepti and experience its uniqueness.<br>
+     We welcome you to join us in celebrating Chepti.</p>
+</div>
+
+<!-- Contact info -->
+<div class="contact">
+  If you want to visit Chepti, please contact us: 9812121212
+</div>
+
+</body>
+</html>
